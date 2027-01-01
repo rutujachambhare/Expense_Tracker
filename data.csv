@@ -1,0 +1,31 @@
+Date,Category,Description,Amount,Payment_Method
+2026-11-01,Food,Breakfast,120,UPI
+2026-11-02,Travel,Bus ticket,50,Cash
+2026-11-03,Shopping,Clothes,1200,UPI
+2026-11-04,Food,Lunch,180,Cash
+2026-11-05,Education,Notebook,250,UPI
+2026-11-06,Entertainment,Movie ticket,300,Card
+2026-11-07,Travel,Auto fare,100,Cash
+2026-11-08,Food,Dinner,220,UPI
+2026-11-09,Shopping,Stationery,350,UPI
+2026-11-10,Education,Online course,999,Card
+2026-11-11,Food,Snacks,80,Cash
+2026-11-12,Travel,Train ticket,450,UPI
+2026-11-13,Bills,Mobile recharge,299,UPI
+2026-11-14,Food,Lunch,160,Cash
+2026-11-15,Entertainment,Cinema snacks,200,UPI
+2026-11-16,Shopping,Footwear,850,Card
+2026-11-17,Travel,Bus ticket,50,Cash
+2026-11-18,Food,Dinner,250,UPI
+2026-11-19,Education,Books,600,UPI
+2026-11-20,Bills,Internet bill,599,UPI
+2026-11-21,Food,Breakfast,100,Cash
+2026-11-22,Travel,Auto fare,120,UPI
+2026-11-23,Entertainment,Game subscription,199,Card
+2026-11-24,Shopping,Accessories,400,UPI
+2026-11-25,Food,Lunch,180,Cash
+2026-11-26,Education,Printing,100,Cash
+2026-11-27,Travel,Train ticket,350,UPI
+2026-11-28,Bills,Electricity bill,750,UPI
+2026-11-29,Food,Dinner,230,Cash
+2026-11-30,Shopping,Gift,500,UPI
