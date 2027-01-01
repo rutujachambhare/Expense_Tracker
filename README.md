@@ -7,11 +7,13 @@
   <img src="https://img.shields.io/badge/Library-Pandas-purple">
   <img src="https://img.shields.io/badge/Project-Beginner-green">
 </p>
+
 ## 📌 About the Project
 This project analyses personal expenses using Python
 and the Pandas library.
 It helps understand spending habits, monthly expenses,
 payment methods and budget management.
+
 ## 🚀 Features
 - Calculate total expenses
 - Calculate average expenses
@@ -22,11 +24,13 @@ payment methods and budget management.
 - Budget tracking
 - Sort transactions
 - Export reports to CSV
+
 ## 🛠️ Technologies Used
 - Python
 - Pandas
 - CSV
 - VS Code
+
 ## 📂 Project Structure
 Expense-Tracker-Analysis/
 ├── dataset/
@@ -39,10 +43,13 @@ Expense-Tracker-Analysis/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+
 ## ⚙️ Installation
 pip install -r requirements.txt
+
 ## ▶️ Run Project
 python app.py
+
 ## 📊 Learning Outcomes
 - Data manipulation using Pandas
 - CSV file handling
@@ -50,6 +57,7 @@ python app.py
 - Statistical analysis
 - Monthly expense tracking
 - Data exporting
+
 ## 👩‍💻 Author
 Created as a Python and Pandas learning project.
 <p align="center">
